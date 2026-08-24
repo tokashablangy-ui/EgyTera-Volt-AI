@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+.vscode/
+models/pjme_model.joblib
+models/pjme_enhanced_model.joblib
