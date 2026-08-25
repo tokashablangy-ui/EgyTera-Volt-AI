@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function AIExecutiveAnalysis() {
   const navigate = useNavigate()
@@ -60,8 +61,8 @@ function AIExecutiveAnalysis() {
         setError('')
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/ai/executive-analysis?hours=168'
-        )
+  `${API_BASE_URL}/api/ai/executive-analysis?hours=168`
+)
 
         const result = await response.json()
 

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function ModelSystemInfo() {
   const navigate = useNavigate()
@@ -60,7 +61,7 @@ function ModelSystemInfo() {
         setError('')
 
         const response = await fetch(
-          'http://127.0.0.1:8000/api/prediction/model-info'
+          `${API_BASE_URL}/api/prediction/model-info`
         )
 
         const result = await response.json()

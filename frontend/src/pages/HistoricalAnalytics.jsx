@@ -10,6 +10,7 @@ import {
 } from 'recharts'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function HistoricalAnalytics() {
   const navigate = useNavigate()
@@ -28,10 +29,10 @@ function HistoricalAnalytics() {
 
         const [hourlyRes, dailyRes, monthlyRes, yearlyRes] =
           await Promise.all([
-            fetch('http://127.0.0.1:8000/api/dashboard/hourly'),
-            fetch('http://127.0.0.1:8000/api/dashboard/daily'),
-            fetch('http://127.0.0.1:8000/api/dashboard/monthly'),
-            fetch('http://127.0.0.1:8000/api/dashboard/yearly'),
+            fetch(`${API_BASE_URL}/api/dashboard/hourly`),
+            fetch(`${API_BASE_URL}/api/dashboard/daily`),
+            fetch(`${API_BASE_URL}/api/dashboard/monthly`),
+            fetch(`${API_BASE_URL}/api/dashboard/yearly`),
           ])
 
         if (

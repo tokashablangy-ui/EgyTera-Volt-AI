@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function Prediction() {
   const navigate = useNavigate()
@@ -69,7 +70,7 @@ function Prediction() {
       const datetime = `${predictionDate} ${predictionTime}:00`
 
       const response = await fetch(
-        'http://127.0.0.1:8000/api/prediction/predict',
+        `${API_BASE_URL}/api/prediction/predict`,
         {
           method: 'POST',
           headers: {

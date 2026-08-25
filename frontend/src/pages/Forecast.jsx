@@ -11,6 +11,7 @@ import {
 } from 'recharts'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function Forecast() {
   const navigate = useNavigate()
@@ -78,7 +79,7 @@ function Forecast() {
       }
 
       const response = await fetch(
-        'http://127.0.0.1:8000/api/forecast/generate',
+        `${API_BASE_URL}/api/forecast/generate`,
         {
           method: 'POST',
           headers: {
@@ -95,7 +96,6 @@ function Forecast() {
       }
 
       const result = await response.json()
-
       setForecast(result)
     } catch (err) {
       console.error('Forecast error:', err)

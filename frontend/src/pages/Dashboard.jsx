@@ -10,6 +10,7 @@ import {
 } from 'recharts'
 import { useNavigate } from 'react-router-dom'
 import egyteraLogo from '../assets/egytera-logo.png'
+import API_BASE_URL from '../api'
 
 function Dashboard() {
   const navigate = useNavigate()
@@ -25,7 +26,7 @@ function Dashboard() {
     const loadOverview = async () => {
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/dashboard/overview'
+          `${API_BASE_URL}/api/dashboard/overview`
         )
 
         if (!response.ok) {
@@ -49,7 +50,7 @@ function Dashboard() {
     const loadHourlyData = async () => {
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/dashboard/hourly'
+          `${API_BASE_URL}/api/dashboard/hourly`
         )
 
         if (!response.ok) {
@@ -71,7 +72,7 @@ function Dashboard() {
     const loadPeakHours = async () => {
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/dashboard/peak-hours'
+          `${API_BASE_URL}/api/dashboard/peak-hours`
         )
 
         if (!response.ok) {
@@ -93,7 +94,7 @@ function Dashboard() {
     const loadPeakDays = async () => {
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/dashboard/peak-days'
+          `${API_BASE_URL}/api/dashboard/peak-days`
         )
 
         if (!response.ok) {
@@ -115,7 +116,7 @@ function Dashboard() {
     const loadBusinessInsights = async () => {
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/insights/business',
+          `${API_BASE_URL}/api/insights/business`,
           {
             method: 'POST',
             headers: {
@@ -155,35 +156,35 @@ function Dashboard() {
       path: '/historical-analytics',
     },
     {
-  icon: '↗',
-  label: 'Forecast',
-  path: '/forecast',
-},
+      icon: '↗',
+      label: 'Forecast',
+      path: '/forecast',
+    },
     {
-  icon: '⌁',
-  label: 'Prediction',
-  path: '/prediction',
-},
+      icon: '⌁',
+      label: 'Prediction',
+      path: '/prediction',
+    },
     {
-  icon: '◇',
-  label: 'Business Insights',
-  path: '/business-insights',
-},
+      icon: '◇',
+      label: 'Business Insights',
+      path: '/business-insights',
+    },
     {
-  icon: '✓',
-  label: 'Recommendations',
-  path: '/recommendations',
-},
+      icon: '✓',
+      label: 'Recommendations',
+      path: '/recommendations',
+    },
     {
-  icon: '✦',
-  label: 'AI Executive Analysis',
-  path: '/ai-executive-analysis',
-},
+      icon: '✦',
+      label: 'AI Executive Analysis',
+      path: '/ai-executive-analysis',
+    },
     {
-  icon: '⚙',
-  label: 'Model & System Info',
-  path: '/model-system-info',
-},
+      icon: '⚙',
+      label: 'Model & System Info',
+      path: '/model-system-info',
+    },
   ]
 
   const handleLogout = () => {
