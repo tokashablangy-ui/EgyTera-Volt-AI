@@ -427,4 +427,15 @@ FRONTEND_API_GUIDE.md
 
 ```
 
+## 👥 Team
+
+| Name | GitHub |
+|------|--------|
+| Aya Shaaban Gameel | [ayashaaban049-crypto](https://github.com/ayashaaban049-crypto) |
+| Toka Mohamed | [tokashablangy-ui](https://github.com/tokashablangy-ui) |
+| Manar Harby | [manarharbyabdelmoneam-cmd](https://github.com/manarharbyabdelmoneam-cmd) |
+| Ganna Emad | [Gannaemad387](https://github.com/Gannaemad387) |
+| Aya Samir | — |
+...
+
 
